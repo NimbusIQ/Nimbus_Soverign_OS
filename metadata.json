@@ -1,0 +1,8 @@
+{
+  "name": "Nimbus IQ AI Sovereign Command",
+  "description": "A 3D, generative design dashboard showcasing the Nimbus Ecosystem Flywheel status, reflecting a direct, no-BS, future-forward persona.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
